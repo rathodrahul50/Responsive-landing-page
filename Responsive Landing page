@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    line-height:1.6;
+}
+
+/* Navigation Bar */
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:transparent;
+    transition:0.4s;
+    z-index:1000;
+}
+
+nav.scrolled{
+    background:#222;
+    box-shadow:0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo{
+    color:#fff;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00d4ff;
+    border-bottom:2px solid #00d4ff;
+    padding-bottom:5px;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    background:linear-gradient(to right,#141e30,#243b55);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:#00d4ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Sections */
+section{
+    padding:100px 20px;
+    text-align:center;
+}
+
+#about{background:#f4f4f4;}
+#services{background:#e9ecef;}
+#contact{background:#f4f4f4;}
+
+/* Responsive Design */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    nav ul{
+        margin-top:10px;
+    }
+
+    nav ul li{
+        margin:0 10px;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+    <div class="logo">SkillCraft</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Responsive Landing Page</h1>
+    <p>Interactive Navigation Menu with Scroll and Hover Effects</p>
+    <button>Get Started</button>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We build modern and responsive websites for businesses and individuals.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <p>Web Development, UI/UX Design, Frontend Development, and Digital Solutions.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@example.com</p>
+</section>
+
+<script>
+window.addEventListener("scroll", function(){
+    let navbar = document.getElementById("navbar");
+
+    if(window.scrollY > 50){
+        navbar.classList.add("scrolled");
+    } else {
+        navbar.classList.remove("scrolled");
+    }
+});
+</script>
+
+</body>
+</html>(task-1)
